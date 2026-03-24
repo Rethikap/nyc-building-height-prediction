@@ -1,0 +1,25 @@
+# Data (too large for GitHub)
+data/raw/
+data/processed/
+
+# Models (too large for GitHub)
+models/*.pkl
+models/*.npy
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
